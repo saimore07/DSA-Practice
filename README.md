@@ -10,6 +10,7 @@ I am solving Data Structures and Algorithms problems using Java, organized by to
   - Two Sum II
   - Three Sum
   - Sort Colors
+  - Move Zeros
 
 ---
 
