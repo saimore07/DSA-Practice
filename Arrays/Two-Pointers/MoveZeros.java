@@ -1,6 +1,8 @@
 /*
 Leetcode: 283.Move Zeros
 
+Difficulty:Easy
+
 Approach:
 
 Traverse the array from left  to right
