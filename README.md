@@ -12,6 +12,9 @@ I am solving Data Structures and Algorithms problems using Java, organized by to
   - Sort Colors
   - Move Zeros
   - Container With Most Water
+  - Trapping Rain Water
+  - Maximum Sum of Distinct Subarrays With Length k
+  
 
 ---
 
