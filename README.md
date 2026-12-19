@@ -13,6 +13,8 @@ I am solving Data Structures and Algorithms problems using Java, organized by to
   - Move Zeros
   - Container With Most Water
   - Trapping Rain Water
+
+- **Sliding Window**
   - Maximum Sum of Distinct Subarrays With Length k
   
 
