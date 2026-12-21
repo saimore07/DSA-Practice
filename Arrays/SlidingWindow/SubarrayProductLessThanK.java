@@ -1,0 +1,36 @@
+/*
+
+Leetcode: 713.Subarrray Product less than k
+
+
+Time Complexity:O(n)
+
+Difficulty:Medium
+ */
+
+
+class Solution {
+    public int numSubarrayProductLessThanK(int[] nums, int k) {
+
+        if(k<=1) return 0;
+
+
+        int n=nums.length,left=0;
+        int count=0,product=1;
+
+        for(int right=0;right<n;right++){
+
+            product*=nums[right];
+
+            while(product>=k){
+                product/=nums[left];
+                left++;
+            }
+             
+             count+=right-left+1;
+
+        }
+        return count;
+        
+    }
+}
