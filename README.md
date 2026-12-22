@@ -16,8 +16,13 @@ I am solving Data Structures and Algorithms problems using Java, organized by to
 
 - **Sliding Window**
   - Maximum Sum of Distinct Subarrays With Length k
+  - Maximum consecutive Ones
   - Max Consecutive Ones III
   - Subarrray Product less than k
+  - Sliding Window Maximum
+
+
+  
 
   
 
