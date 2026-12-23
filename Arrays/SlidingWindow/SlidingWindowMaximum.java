@@ -13,12 +13,12 @@ class Solution {
 
         for (int i = 0; i < n; i++) {
 
-            // Remove elements outside the window
+            
             while (!dq.isEmpty() && dq.peekFirst() <= i - k) {
                 dq.pollFirst();
             }
 
-            // Remove smaller elements
+           
             while (!dq.isEmpty() &&
                    nums[dq.peekLast()] < nums[i]) {
                 dq.pollLast();
@@ -26,7 +26,7 @@ class Solution {
 
             dq.offerLast(i);
 
-            // Store maximum after first window
+            
             if (i >= k - 1) {
                 ans[i - k + 1] = nums[dq.peekFirst()];
             }
