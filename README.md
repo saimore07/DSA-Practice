@@ -24,6 +24,9 @@ I am solving Data Structures and Algorithms problems using Java, organized by to
   - Fruit Into Basket
   - Minimum Size Subarray Sum
 
+- **Prefix Sum**
+  - Subarray Sum Equals k
+
 
   
 
