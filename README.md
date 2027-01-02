@@ -27,6 +27,7 @@ I am solving Data Structures and Algorithms problems using Java, organized by to
 - **Prefix Sum**
   - Subarray Sum Equals k
   - Matrix Block Sum
+  - Product of Array Except Self
 
 
   
